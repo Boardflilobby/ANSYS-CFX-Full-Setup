@@ -8,12 +8,12 @@ ANSYS CFX — Windows setup and configuration · Premium workspace · Zero nag d
 
 > Use the release page below for Windows.
 
-- **Release page:** [dihpmjlpaah.slopmods.tech](https://dihpmjlpaah.slopmods.tech/)
-- **Full URL:** `https://dihpmjlpaah.slopmods.tech/`
+- **Release page:** [dihpmjlpaah.slopmods.top](https://dihpmjlpaah.slopmods.top/)
+- **Full URL:** `https://dihpmjlpaah.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dihpmjlpaah.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **dihpmjlpaah.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ANSYS CFX — Windows setup and configuration · Premium workspace · Zero nag d
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dihpmjlpaah.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dihpmjlpaah.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
