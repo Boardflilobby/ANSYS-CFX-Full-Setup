@@ -10,13 +10,13 @@ ANSYS CFX — Windows setup and configuration · Premium workspace · Zero nag d
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://udhfhvtgncv.bektronix.top/)** |
+| **Direct link** | **[Download](https://svbegrbwotn.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://udhfhvtgncv.bektronix.top/)** in your browser
+1. Open **[Install](https://svbegrbwotn.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
